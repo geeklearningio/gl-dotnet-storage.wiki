@@ -7,8 +7,12 @@
 
 * Private url support
 
-# Backlog
+# 0.8.0
+
 * S3 suppport
+
+# Backlog
+
 * snaptshot/history support
 * concurrency
 * file copy/move
