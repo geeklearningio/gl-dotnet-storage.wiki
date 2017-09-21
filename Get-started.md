@@ -15,7 +15,6 @@ services.AddStorage(this.Configuration.GetSection("Storage"))
 If using FileSystemStorage and you want to expose a container, you'll need the FileSystemStorageServer Middleware. 
 You can add to the pipeline in your Configure
 
-```
-csharp
+```csharp
  app.UseFileSystemStorageServer();
 ```
